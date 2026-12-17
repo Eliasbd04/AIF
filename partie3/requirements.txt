@@ -1,0 +1,13 @@
+# Partie 3 (à fusionner avec le requirements.txt commun)
+pandas
+scikit-learn
+joblib
+annoy
+sentence-transformers
+transformers
+torch            # dans le Dockerfile : version CPU, voir README
+flask
+gradio
+requests
+matplotlib       # notebooks seulement
+tabulate         # notebooks seulement (DataFrame.to_markdown)
